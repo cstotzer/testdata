@@ -1,0 +1,88 @@
+from datetime import datetime
+
+ALBUMS: list[dict] = [
+    {
+        "id": 1,
+        "title": "Are You Experienced",
+        "artist_id": 1,
+        "release_date": datetime(1967, 5, 12),
+        "rating": 5,
+    },
+    {
+        "id": 2,
+        "title": "Electric Ladyland",
+        "artist_id": 1,
+        "release_date": datetime(1968, 10, 16),
+        "rating": 5,
+    },
+    {
+        "id": 3,
+        "title": "Nevermind",
+        "artist_id": 2,
+        "release_date": datetime(1991, 9, 24),
+        "rating": 5,
+    },
+    {
+        "id": 4,
+        "title": "In Utero",
+        "artist_id": 2,
+        "release_date": datetime(1993, 9, 13),
+        "rating": 4,
+    },
+    {
+        "id": 5,
+        "title": "Back to Black",
+        "artist_id": 3,
+        "release_date": datetime(2006, 10, 27),
+        "rating": 5,
+    },
+    {
+        "id": 6,
+        "title": "Frank",
+        "artist_id": 3,
+        "release_date": datetime(2003, 11, 18),
+        "rating": 4,
+    },
+    {
+        "id": 7,
+        "title": "Beauty Behind the Madness",
+        "artist_id": 4,
+        "release_date": datetime(2015, 8, 28),
+        "rating": 4,
+    },
+    {
+        "id": 8,
+        "title": "After Hours",
+        "artist_id": 4,
+        "release_date": datetime(2020, 3, 20),
+        "rating": 5,
+    },
+    {
+        "id": 9,
+        "title": "Bad Omens",
+        "artist_id": 5,
+        "release_date": datetime(2016, 8, 19),
+        "rating": 4,
+    },
+    {
+        "id": 10,
+        "title": "Finding God Before God Finds Me",
+        "artist_id": 5,
+        "release_date": datetime(2019, 10, 4),
+        "rating": 4,
+    },
+    {
+        "id": 11,
+        "title": "Head Hunters",
+        "artist_id": 6,
+        "release_date": datetime(1973, 10, 13),
+        "rating": 5,
+    },
+    {
+        "id": 12,
+        "title": "Maiden Voyage",
+        "artist_id": 6,
+        "release_date": datetime(1965, 3, 17),
+        "rating": 5,
+    },
+]

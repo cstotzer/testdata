@@ -18,6 +18,8 @@ from sqlalchemy.orm import (
     relationship,
 )
 
+from testdata.albums import ALBUMS
+from testdata.artists import ARTISTS
 from testdata.core import Genre, load_artists
 
 
@@ -75,7 +77,9 @@ def session(url: str = "sqlite:///:memory:") -> Session:
     Base.metadata.create_all(engine)
 
     with Session(engine) as session:
-        for artist_data in load_artists():
-            session.add(Artist(**artist_data))
+        for artist in ARTISTS:
+            session.add(Artist(**artist))
+        for album in ALBUMS:
+            session.add(Album(**album))
         session.commit()
         return session
